@@ -1,0 +1,93 @@
+<!DOCTYPE html>  <html lang="vi">    <head>      <meta charset="UTF-8">        <meta name="viewport" content="width=device-width, initial-scale=1.0">        
+<title>Portfolio - Huỳnh Trọng Nhân</title>        
+<style>        
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}        
+body{font-family:Arial,sans-serif;background:#080d1b;color:white;line-height:1.7}        
+header{background:#111a30;padding:18px 5%;position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center}        
+.logo{color:#ffd700;font-size:22px;font-weight:bold}        
+nav a{color:white;text-decoration:none;margin:0 7px;font-size:13px}        
+nav a:hover{color:#ffd700}        
+section{padding:65px 8%;scroll-margin-top:65px}        
+.hero{text-align:center;background:linear-gradient(135deg,#14274c,#080d1b);padding:100px 8%}        
+.hero h1{font-size:36px;margin-bottom:15px}        
+.hero span{color:#ffd700}        
+.hero p{color:#ddd;margin-bottom:25px}        
+.btn{display:inline-block;background:#ffd700;color:#111;padding:12px 25px;border-radius:8px;text-decoration:none;font-weight:bold}        
+h2{text-align:center;color:#ffd700;font-size:28px;margin-bottom:30px}        
+.card{background:#141e35;padding:25px;border-radius:14px;margin:15px 0}        
+.about{text-align:center}        
+.about h3,.card h3{color:#ffd700;margin-bottom:10px}        
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}        
+.skill{text-align:center;background:#141e35;padding:20px;border-radius:12px}        
+.skill strong{color:#ffd700;font-size:20px}        
+.project{background:#141e35;padding:22px;border-radius:12px;margin:15px 0}        
+.project h3{color:#ffd700}        
+.contact{text-align:center;background:#111a30}        
+.contact p{margin:12px}        
+footer{text-align:center;padding:20px;color:#aaa}        
+@media(max-width:600px){        
+header{flex-direction:column;gap:10px}        
+nav a{font-size:12px;margin:0 4px}        
+.hero h1{font-size:28px}        
+.skills{grid-template-columns:1fr}        
+}        
+</style>        
+</head>        
+<body>  <header>        
+<div class="logo"> HUỲNH TRỌNG NHÂN</div>        
+<nav>        
+<a href="#home">Trang chủ</a>        
+<a href="#about">Bản thân</a>        
+<a href="#skills">Kỹ năng</a>        
+<a href="#projects">Dự án</a>        
+<a href="#contact">Liên hệ</a>        
+</nav>        
+</header>  <section class="hero" id="home">        
+<h1>Xin chào! Tôi là <span>Huỳnh Trọng Nhân</span></h1>        
+<p>Chào mừng bạn đến với Portfolio cá nhân của tôi.</p>        
+<p>Tôi yêu thích công nghệ thông tin và đam mê khám phá lập trình.</p>        
+<a href="#about" class="btn">Tìm hiểu về tôi</a>        
+</section>  <section id="about">        
+<h2>VỀ BẢN THÂN</h2>        
+<div class="card about">        
+<h3>Xin chào, tôi là Huỳnh Trọng Nhân!</h3>        
+<p>Tôi là học sinh THPT, có niềm đam mê với công nghệ thông tin. Tôi luôn mong muốn học hỏi, khám phá kiến thức mới và phát triển bản thân mỗi ngày.</p>        
+<p>Mục tiêu của tôi là vận dụng kiến thức đã học để tạo ra những sản phẩm công nghệ hữu ích.</p>        
+</div>        
+</section>  <section id="skills">        
+<h2>KỸ NĂNG CỦA TÔI</h2>        
+<div class="skills">        
+<div class="skill">💻<br><strong>HTML</strong><p>Xây dựng cấu trúc website.</p></div>        
+<div class="skill">🎨<br><strong>CSS</strong><p>Thiết kế giao diện đẹp.</p></div>        
+<div class="skill">⚙️<br><strong>JavaScript</strong><p>Tạo tương tác cho website.</p></div>        
+<div class="skill">🤝<br><strong>Làm việc nhóm</strong><p>Giao tiếp và hợp tác.</p></div>        
+</div>        
+</section>  <section id="projects">        
+<h2>CÁC DỰ ÁN ĐÃ THỰC HIỆN</h2>        
+<div class="project">        
+<h3>📚 Website quản lý sách</h3>        
+<p>Xây dựng giao diện quản lý sách bằng HTML và CSS.</p>        
+</div>        
+<div class="project">        
+<h3>📝 Website trắc nghiệm</h3>        
+<p>Thiết kế trang web câu hỏi trắc nghiệm hỗ trợ học tập.</p>        
+</div>        
+<div class="project">        
+<h3>🌐 Portfolio cá nhân</h3>        
+<p>Website giới thiệu bản thân được xây dựng bằng HTML, CSS và JavaScript.</p>        
+</div>        
+</section>  <section id="contact" class="contact">        
+<h2>LIÊN HỆ VỚI TÔI</h2>        
+<p>📧 Email: huynhtrongnhan19042009@gmail.com</p>        
+<p>📍 Địa chỉ: Việt Nam</p>        
+<p>💬 Cảm ơn bạn đã ghé thăm website!</p>        
+</section>  <footer>        
+© 2026 - Portfolio cá nhân | Thiết kế bởi Huỳnh Trọng Nhân        
+</footer>  <script>        
+document.querySelectorAll('nav a').forEach(link=>{        
+link.addEventListener('click',()=>{        
+console.log('Chuyển đến: '+link.textContent);        
+});        
+});        
+</script>  </body>        
+</html>    
